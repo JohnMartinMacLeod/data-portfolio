@@ -11,7 +11,7 @@ Each project is contained in its own repository with a detailed README outlining
 
 **Repository:** [Australia Population Analysis](https://github.com/JohnMartinMacLeod/Australian-population-analysis)
 
-**Description:** Cleaned, reshaped, and analysed estimated Australian resident population data using datasets provided by the Australia Bureau of Statistics.
+**Description:** An analysis of Australia's estimated resident population data, including cleaning, reshaping, and verification of datasets provided by the Australia Bureau of Statistics.
 
 **Focus:**
 
