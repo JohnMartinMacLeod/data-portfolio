@@ -1,6 +1,6 @@
 # Data Portfolio - John Martin Alexander MacLeod
 
-This repositroy serves as an index of my data engineering / data analysis projects.
+This repository serves as an index of my data engineering / data analysis projects.
 Each project is contained in it's own repository with a detailed README outlining the project overview, process, tools, and findings.
 
 ---
