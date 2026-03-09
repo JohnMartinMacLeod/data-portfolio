@@ -24,9 +24,50 @@ Each project is contained in its own repository with a detailed README outlining
 - Python
 - Pandas library
 - PostgreSQL
-- Dbeaver
+- DBeaver
 
-**Status:** Complete
+**Status:** Completed
+
+---
+
+### Decision Learning Tree
+
+**Repository:** [Decision Learning Tree](https://github.com/JohnMartinMacLeod/decision-learning-tree)
+
+**Description:** A recursive decision tree classifier and predictor.
+
+**Focus:**
+
+- Processing CSV files in Python
+- Recursive algorithm design
+- Working with a modular file structure in Python
+
+**Tools:**
+
+- Python
+
+**Status:** Completed
+
+---
+
+### Designing a Database
+
+**Repository:** [Designing a Database](https://github.com/JohnMartinMacLeod/designing-a-database)
+
+**Description:** This project designs and implements a relational database for a fictional fashion retailer.
+
+**Focus:**
+
+- Creating a relational database
+- Designing SQL scripts for table creation, insertion, and queries
+- Understanding how to navigate many-to-many entity relationships
+
+**Tools:**
+
+- SQL
+- MySQL
+
+**Status:** Completed
 
 ---
 
