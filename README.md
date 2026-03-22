@@ -75,15 +75,13 @@ Each project is contained in its own repository with a detailed README outlining
 
 **Repository:** [Steam Store Data Analysis](https://github.com/JohnMartinMacLeod/steam-store-data-analysis)
 
-**Description:**
+**Description:** This project is a work-in-progress. The project will clean raw data from the Steam store and create a queryable database.
 
 **Focus:**
 
 - Transitioning from guided coursework to self-directed analysis
--
+- Exploring the ETL pipeline process
 
-**Tools:**
+**Status:** Work-in-progress
 
--
-
-**Status:** In progress
+---
